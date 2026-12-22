@@ -27,22 +27,22 @@ Convierto datos desordenados en decisiones y tareas repetitivas en sistemas. Con
 
 | Proyecto | Qué resuelve | Stack |
 |---|---|---|
-| [AI Data Analyst Agent](https://github.com/Rumenco1221/ai-data-analyst-agent-text-to-sql) | Preguntas en español → SQL seguro. Capa semántica, sabe decir "no lo sé", 3 capas de seguridad y evals en CI | Python · Claude API · SQLite |
-| [Retail KPI Semantic Model](https://github.com/Rumenco1221/powerbi-retail-kpi-semantic-model) | Modelo Power BI listo para Copilot: esquema estrella + 24 medidas DAX | Power BI · DAX · Power Query |
-| [SQL Revenue Intelligence](https://github.com/Rumenco1221/sql-revenue-intelligence-cohorts-rfm) | Cohortes, RFM, LTV y Pareto con funciones de ventana y tests | SQL · Python |
-| [Excel Report Autopilot](https://github.com/Rumenco1221/excel-report-autopilot-python) | Consolida Excel de sucursales, valida calidad y genera el reporte ejecutivo | Python · pandas · openpyxl |
-| [ElectroHogar Dashboard](https://github.com/Rumenco1221/ElectroHogar-Dashboard-Ventas) | Tablero de ventas con KPIs y pronóstico a 12 meses | Power BI · DAX · Python |
+| [AI Data Analyst Agent](https://github.com/estela-oviedo-data/ai-data-analyst-agent-text-to-sql) | Preguntas en español → SQL seguro. Capa semántica, sabe decir "no lo sé", 3 capas de seguridad y evals en CI | Python · Claude API · SQLite |
+| [Retail KPI Semantic Model](https://github.com/estela-oviedo-data/powerbi-retail-kpi-semantic-model) | Modelo Power BI listo para Copilot: esquema estrella + 24 medidas DAX | Power BI · DAX · Power Query |
+| [SQL Revenue Intelligence](https://github.com/estela-oviedo-data/sql-revenue-intelligence-cohorts-rfm) | Cohortes, RFM, LTV y Pareto con funciones de ventana y tests | SQL · Python |
+| [Excel Report Autopilot](https://github.com/estela-oviedo-data/excel-report-autopilot-python) | Consolida Excel de sucursales, valida calidad y genera el reporte ejecutivo | Python · pandas · openpyxl |
+| [ElectroHogar Dashboard](https://github.com/estela-oviedo-data/ElectroHogar-Dashboard-Ventas) | Tablero de ventas con KPIs y pronóstico a 12 meses | Power BI · DAX · Python |
 
 ## 💻 Desarrollo web y APIs
 
 | Proyecto | Qué es | Stack |
 |---|---|---|
-| [Portfolio Neón](https://github.com/Rumenco1221/portfolio-neon) | Mi portfolio interactivo | HTML · CSS · JS · Canvas |
-| [API de Tareas](https://github.com/Rumenco1221/api-tareas-fastapi) | API REST con login JWT | Python · FastAPI · SQLite |
-| [Recetario React](https://github.com/Rumenco1221/react-recetario) | Buscador de recetas con favoritos | React · Hooks · Context |
-| [Tasky Kanban](https://github.com/Rumenco1221/tasky-kanban) | Tablero de tareas con drag & drop | JavaScript · localStorage |
-| [Beat Studio](https://github.com/Rumenco1221/beat-studio) | Caja de ritmos en el navegador | JavaScript · Web Audio API |
+| [Portfolio Neón](https://github.com/estela-oviedo-data/portfolio-neon) | Mi portfolio interactivo | HTML · CSS · JS · Canvas |
+| [API de Tareas](https://github.com/estela-oviedo-data/api-tareas-fastapi) | API REST con login JWT | Python · FastAPI · SQLite |
+| [Recetario React](https://github.com/estela-oviedo-data/react-recetario) | Buscador de recetas con favoritos | React · Hooks · Context |
+| [Tasky Kanban](https://github.com/estela-oviedo-data/tasky-kanban) | Tablero de tareas con drag & drop | JavaScript · localStorage |
+| [Beat Studio](https://github.com/estela-oviedo-data/beat-studio) | Caja de ritmos en el navegador | JavaScript · Web Audio API |
 
 ## 📊 Estadísticas
 
-![Estadísticas](https://github-readme-stats.vercel.app/api?username=Rumenco1221&show_icons=true&theme=radical)
+![Estadísticas](https://github-readme-stats.vercel.app/api?username=estela-oviedo-data&show_icons=true&theme=radical)

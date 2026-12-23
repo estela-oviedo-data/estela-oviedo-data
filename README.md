@@ -31,6 +31,7 @@ Convierto datos desordenados en decisiones y tareas repetitivas en sistemas. Con
 | [Retail KPI Semantic Model](https://github.com/estela-oviedo-data/powerbi-retail-kpi-semantic-model) | Modelo Power BI listo para Copilot: esquema estrella + 24 medidas DAX | Power BI · DAX · Power Query |
 | [SQL Revenue Intelligence](https://github.com/estela-oviedo-data/sql-revenue-intelligence-cohorts-rfm) | Cohortes, RFM, LTV y Pareto con funciones de ventana y tests | SQL · Python |
 | [Excel Report Autopilot](https://github.com/estela-oviedo-data/excel-report-autopilot-python) | Consolida Excel de sucursales, valida calidad y genera el reporte ejecutivo | Python · pandas · openpyxl |
+| [Sales Executive Dashboard](https://github.com/estela-oviedo-data/Sales-Executive-Dashboard) | Dashboard ejecutivo con KPIs, alertas automáticas y pronóstico con escenarios · [demo](https://estela-oviedo-data.github.io/Sales-Executive-Dashboard/reports/dashboard-ventas-ejecutivo.html) | HTML · CSS · JavaScript |
 | [ElectroHogar Dashboard](https://github.com/estela-oviedo-data/ElectroHogar-Dashboard-Ventas) | Tablero de ventas con KPIs y pronóstico a 12 meses | Power BI · DAX · Python |
 
 ## 💻 Desarrollo web y APIs
